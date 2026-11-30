@@ -2,11 +2,6 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-// Letakkan di folder Assets/Editor
-// Cara pakai: pilih prefab sampah di Project window (boleh banyak sekaligus),
-// lalu jalankan menu Tools > Underwater > Setup Trash Items.
-// Script ini mengisi nama, jumlah slot, dan nilai koin berdasarkan NAMA prefab,
-// dan menambahkan komponen TrashItem kalau belum ada.
 public static class SetupTrashItems
 {
     struct Info

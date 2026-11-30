@@ -2,8 +2,6 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-// Tempelkan script ini ke objek Player (bersama script Inventory).
-// Satu tombol E dipakai untuk: mengambil sampah, dan menjual sampah di Bank Sampah.
 public class TrashPickup : MonoBehaviour
 {
     [Header("Referensi")]
@@ -20,123 +18,135 @@ public class TrashPickup : MonoBehaviour
     [Tooltip("Lama pesan hasil (misalnya 'Terjual!') tampil, dalam detik")]
     public float messageDuration = 2f;
 
-    TrashItem currentTrash;
-    TrashBank currentBank;
-    string message = "";
-    float messageTimer;
+    TrashItem currentTrash;//simpan sampah terdekat
+    TrashBank currentBank;//simpan bank sampah terdekat
+    string message = "";//simpan teks sementara 
+    float messageTimer;//htng mundur pesan smntr akn hlng
 
     void Awake()
     {
-        if (inventory == null) inventory = GetComponent<Inventory>();
+        if (inventory == null) inventory = GetComponent<Inventory>();//kl inventory blm di+ mk akn cr sendiri inventory
     }
 
     void Update()
     {
-        FindNearest();
-
+        FindNearest();//cr smph or bank smph plng dkt
+        //kl ada psn smntr  dikurangi wktny pln2
         if (messageTimer > 0f) messageTimer -= Time.deltaTime;
-        UpdatePrompt();
-
+        UpdatePrompt();//pembaruan petunjuk
+        //cek apkh keyboard kedetek and apkh tombol e ditekan
         if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
-            if (currentBank != null) Sell();
-            else if (currentTrash != null) TryPickup(currentTrash);
+            if (currentBank != null) Sell();//kl lg dkt bank smph mk jual semua
+            else if (currentTrash != null) TryPickup(currentTrash);//kl lg dkt sampah mk ambil
         }
     }
 
-    // Mencari sampah atau bank yang paling dekat
+    //cari sampah atau bank yang paling dekat
     void FindNearest()
     {
+        //reset target sblmnya
         currentTrash = null;
         currentBank = null;
 
-        Vector3 center = transform.position + centerOffset;
-        Collider[] hits = Physics.OverlapSphere(center, pickupRadius, Physics.AllLayers, QueryTriggerInteraction.Collide);
+        Vector3 center = transform.position + centerOffset;//menentukan titik tengah bola radar
+        Collider[] hits = Physics.OverlapSphere(center, pickupRadius, Physics.AllLayers, QueryTriggerInteraction.Collide);//daftar benda sekitar player
 
-        float best = float.MaxValue;
-        foreach (var hit in hits)
+        float best = float.MaxValue;//jrk terdekat smntr
+        foreach (var hit in hits)//cek benda yg trtngkp radar
         {
-            // Jarak dihitung ke tepi collider, supaya objek besar tetap terdeteksi
+            //hitung jarak dr dada player ke tepi terdekat benda 
             float d = (hit.bounds.ClosestPoint(center) - center).sqrMagnitude;
-            if (d >= best) continue;
+            if (d >= best) continue;//kl bnda lebih jauh dr jrk terdekat smntara mk dilewati
 
+            //cek apkh benda punya script trashbank
             TrashBank bank = hit.GetComponentInParent<TrashBank>();
             if (bank != null)
             {
-                best = d;
-                currentBank = bank;
-                currentTrash = null;
+                best = d;//smpn sbg rekor jrk terdekat baru
+                currentBank = bank;//target skrng bank sampah
+                currentTrash = null;//kosongkan target sampah
                 continue;
             }
 
+            //kl bkn bank, apkh benda ini punya trashitem and masih aktif
             TrashItem t = hit.GetComponentInParent<TrashItem>();
             if (t != null && t.gameObject.activeInHierarchy)
             {
-                best = d;
-                currentTrash = t;
-                currentBank = null;
+                best = d;//smpn sbg rekor jrk terdekat baru
+                currentTrash = t;//target skrng sampah ini
+                currentBank = null;//ksngkn target bank
             }
         }
     }
 
     void UpdatePrompt()
     {
-        if (promptText == null) return;
+        if (promptText == null) return;//kl ngga ada teks ui brhnt
 
+        //kl ada pesan hasil ditampilkan dulu
         if (messageTimer > 0f)
         {
             promptText.text = message;
             return;
         }
 
+        //kl lg dkt bank sampah
         if (currentBank != null)
         {
-            if (inventory.items.Count == 0)
+            if (inventory.items.Count == 0)//kl gk ada sampah
                 promptText.text = currentBank.bankName + ": belum ada sampah untuk dijual";
-            else
+            else// kl ada tampil tekan e dan tampil jumlah koin kl sampah dijual
                 promptText.text = "Tekan E untuk jual sampah di " + currentBank.bankName + " (+" + inventory.TotalValue + " koin)";
         }
+        //kl lg deket sampah
         else if (currentTrash != null)
         {
+            //gbngn teks info sampah
             string info = currentTrash.itemName + " (" + currentTrash.slotSize + " slot, " + currentTrash.value + " koin)";
+            //cek ke inventory apkh slot msh muat
             if (inventory.CanAdd(currentTrash.slotSize))
                 promptText.text = "Tekan E untuk ambil " + info;
             else
                 promptText.text = "Slot tidak cukup! " + currentTrash.itemName + " butuh " + currentTrash.slotSize + " slot";
         }
+        //kl ngga dkt apa2 kosong
         else
         {
             promptText.text = "";
         }
     }
 
+    //fungsi ambil sampah
     void TryPickup(TrashItem item)
     {
-        if (inventory.TryAdd(item))
+        if (inventory.TryAdd(item))//cb masuk inventory, kl berhasil muat
         {
-            item.gameObject.SetActive(false);
+            item.gameObject.SetActive(false);//objek sampah dihilangkan di game
         }
     }
 
+    //fungsi jual semua sampah
     void Sell()
     {
-        if (inventory.items.Count == 0)
+        if (inventory.items.Count == 0)//kl kantong ksng
         {
             ShowMessage("Tidak ada sampah untuk dijual");
             return;
         }
 
-        int earned = inventory.SellAll();
-        ShowMessage("Terjual! +" + earned + " koin");
+        int earned = inventory.SellAll();//jual semua di inventory
+        ShowMessage("Terjual! +" + earned + " koin");//tampil pesan sukses
     }
 
+    //fungsi pembantu buat tampilin pesan sementara
     void ShowMessage(string text)
     {
-        message = text;
-        messageTimer = messageDuration;
+        message = text;//teks pesan
+        messageTimer = messageDuration;//set hitung mundur
     }
 
-    // Menampilkan lingkaran jangkauan di Scene View saat Player dipilih
+    // menampilkan lingkaran jangkauan di Scene View saat Player dipilih
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
