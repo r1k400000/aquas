@@ -1,0 +1,616 @@
+fileFormatVersion: 2
+guid: 7580146c8e1648442835d11d15127142
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Carapace _ amber marginal shields
+    second: {fileID: 2100000, guid: 72733fcdd6152cd4b9d084943ed032d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Carapace _ golden sutures
+    second: {fileID: 2100000, guid: 52422f7c96eeb3540b9c2697ec9c966f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Carapace _ patinated tortoiseshell
+    second: {fileID: 2100000, guid: 473e3b5a472cb1f4f94b2ca912615791, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 1
+    second: {fileID: 2100000, guid: 8c4a263149e2d404fbf7579edb0414a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 2
+    second: {fileID: 2100000, guid: f7aabcbb9a62693479035c26d3b7d09b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 3
+    second: {fileID: 2100000, guid: 59517f52be5aeee438f9f1a7742e6ce4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 4
+    second: {fileID: 2100000, guid: 6ba19fa24f7966a47b541b93997143a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 5
+    second: {fileID: 2100000, guid: bc12a720e542e4246a1f777d7d510bd0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 6
+    second: {fileID: 2100000, guid: 262fb17f12fb3a34e8a93992c3f89514, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 7
+    second: {fileID: 2100000, guid: df65a298ce136c44f9e0f9866bffea5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chromis scale _ 8
+    second: {fileID: 2100000, guid: 9abefd8961522734a96f7b8a821ef7a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cinnamon freckles
+    second: {fileID: 2100000, guid: 156ed44ed0502e647a20602c8205c9ee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Eye _ antique gold
+    second: {fileID: 2100000, guid: fe83ad31dafa73b45a103d5591cb3333, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Eye _ luminous amber
+    second: {fileID: 2100000, guid: ae209ebab3b502442972b600537e5909, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Eye _ petrol limbus
+    second: {fileID: 2100000, guid: 5057fd489d76f274d9a6c4cdba8f5340, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Eyes _ deep obsidian
+    second: {fileID: 2100000, guid: 6a9cd574c5a3dce45a2ce46f47f2c26e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Eyes _ reflected pearl
+    second: {fileID: 2100000, guid: a51addd2caf472a4983dce0caf2b96ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin _ bougainvillea
+    second: {fileID: 2100000, guid: 13bb33722fd3f454d9adfcf6c50e3ce7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin _ cerulean edge
+    second: {fileID: 2100000, guid: c92fd050fbcc5fd43bbdbe2bf1e19809, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin _ icy cyan rays
+    second: {fileID: 2100000, guid: 624929c88225bb64e9bd26a7abbb8dbc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin _ lilac ribs
+    second: {fileID: 2100000, guid: f5cbbfa6a4aab6242a337feb45e409bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin _ mulberry
+    second: {fileID: 2100000, guid: 4b4c130e239b2e54ab8d88145ece093b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin _ sea glass
+    second: {fileID: 2100000, guid: dce23d97031a29a41abfe8b2c0011e48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Flippers _ sea green mosaic
+    second: {fileID: 2100000, guid: f97bd6691da224043933a9fc1f4da53b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lagoon _ iridescent skin
+    second: {fileID: 2100000, guid: 8833993ce212d3743888f6c0c33931fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mandarin _ fine enamel scales
+    second: {fileID: 2100000, guid: f51401a2f86e661429378af2d9906b41, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Midnight indigo piping
+    second: {fileID: 2100000, guid: 1742cd6ed96ec2f489592903fb4c8691, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mouth _ warm shadow
+    second: {fileID: 2100000, guid: c63956e2e574e8145bcaaa3d2a2adf0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Olive orbital ridge
+    second: {fileID: 2100000, guid: 7c82cf8a52e51e74f8b6dc0046f3173b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orchid lips
+    second: {fileID: 2100000, guid: 675c4f338699e1a41bf860ac6f5a7b3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Persimmon lips
+    second: {fileID: 2100000, guid: 629b4e1fd8701fc449517b7316e2b109, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastron _ warm ivory
+    second: {fileID: 2100000, guid: ba8cd8171bd8f924b93ae8d2f6edeb08, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Porcelain white band
+    second: {fileID: 2100000, guid: 2cf6326899ac7874db4470dcb4bfed22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Saffron ray
+    second: {fileID: 2100000, guid: b7600e0de5f898940a672a198decc62b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Seahorse _ amber stipple
+    second: {fileID: 2100000, guid: 380d1a59d16a25a47b82c830c421c698, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Seahorse _ buttercream belly
+    second: {fileID: 2100000, guid: c5153bc464af4e048a6ca6230fdbbbba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Seahorse _ fire opal back
+    second: {fileID: 2100000, guid: 236da0ed127faae42b7309e3aa516199, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Seahorse _ honey ridge
+    second: {fileID: 2100000, guid: 0f18a23c5543a3543b82ab4b2047b7ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Seahorse _ translucent gold
+    second: {fileID: 2100000, guid: 58881c579fc903c43929269292dff5b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Slate blue rim rays
+    second: {fileID: 2100000, guid: 2a101b0a61cb2bc44a5857d1a0e63ef5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Turtle _ beak line
+    second: {fileID: 2100000, guid: 9f2a547fad67e374881c68fc2be43c62, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Turtle _ reticulated olive jade
+    second: {fileID: 2100000, guid: 65da00003c351514d841f8fe45dcd2d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Turtle _ soft neck folds
+    second: {fileID: 2100000, guid: 2916fbee0811f9541bfb0f9b2163e408, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Vermilion fin silk
+    second: {fileID: 2100000, guid: c0f2ff4be07aba34eb28723e8b4345dd, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Amphiprion___three_enamel_bars_Porcelain_white_band_Base_Color
+    second: {fileID: 2800000, guid: c81de672ea5647946b82318afe9658f3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Amphiprion___three_enamel_bars_Porcelain_white_band_Normal
+    second: {fileID: 2800000, guid: 93595ee573ca2034a838744878498d40, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carapace___golden_sutures_basecolor
+    second: {fileID: 2800000, guid: 814ed696aedc602418f1e58535d6240b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carapace___scalloped_marginal_shields_Carapace___amber_marg
+    second: {fileID: 2800000, guid: 231b5d4e29341664d91d3c9af57ab87c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carapace___scalloped_marginal_shields_Carapace___amber_marginal
+    second: {fileID: 2800000, guid: 9270bb96fd7e848419cc5d0b96911a20, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carapace___vertebral_and_costal_shields_Carapace___patinate
+    second: {fileID: 2800000, guid: facb7a66f2c9623479cb5bab8ce2e533, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carapace___vertebral_and_costal_shields_Carapace___patinated_to
+    second: {fileID: 2800000, guid: 3e4d2841f95708249be49364160b978e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___1_basecolor
+    second: {fileID: 2800000, guid: fc39e24499fc15748be96d08defea92a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___2_basecolor
+    second: {fileID: 2800000, guid: 353e5699c0242f64abbdffa24a33015a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___3_basecolor
+    second: {fileID: 2800000, guid: e7c438a6aa068314981cc74838aabda9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___4_basecolor
+    second: {fileID: 2800000, guid: 3c8e2d0a1499a4240909cf75b25c9dc5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___5_basecolor
+    second: {fileID: 2800000, guid: 0dcfa5f6f98787649baf83be6be3cd54, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___6_basecolor
+    second: {fileID: 2800000, guid: 7061a79aeed8b4048a599ae5be90898f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___7_basecolor
+    second: {fileID: 2800000, guid: c2d3969f14402e24ab4f51f0ac21f183, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chromis_scale___8_basecolor
+    second: {fileID: 2800000, guid: 848634237c3549440843b5ac0931a34f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cinnamon_freckles_basecolor
+    second: {fileID: 2800000, guid: 0190867ea31aa294a9cad578b0855310, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Eye___antique_gold_basecolor
+    second: {fileID: 2800000, guid: b96c478c58cb3ad47b46c58283d50adb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Eye___luminous_amber_basecolor
+    second: {fileID: 2800000, guid: 49cae70b73f2fb2458d434b1bdd10edf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Eye___petrol_limbus_basecolor
+    second: {fileID: 2800000, guid: 0a0b0cf2839ef9c4290a43646916c78e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Eyes___deep_obsidian_basecolor
+    second: {fileID: 2800000, guid: 2fe41528eb1b1824bb21f3e5283b8650, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Eyes___reflected_pearl_basecolor
+    second: {fileID: 2800000, guid: ad4f2ec7f31fa2745a8056e1b1a45197, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin___bougainvillea_basecolor
+    second: {fileID: 2800000, guid: e71b5e3dacfa4d14ba26b7ae9af599cf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin___cerulean_edge_basecolor
+    second: {fileID: 2800000, guid: ced5ffeeab282fc448cfeae06142ae7b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin___icy_cyan_rays_basecolor
+    second: {fileID: 2800000, guid: 2674be135dfd0eb4c855bc44c7a9e9cf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin___lilac_ribs_basecolor
+    second: {fileID: 2800000, guid: 67612e8bb3e912340bcfc76313e93cae, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin___mulberry_basecolor
+    second: {fileID: 2800000, guid: d8b41f65ed70a5a4083fad52b6ff5fcf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin___sea_glass_basecolor
+    second: {fileID: 2800000, guid: 7b0f330f2471b714e9d98fffcf126f5d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Flippers___sea_green_mosaic_Base_Color
+    second: {fileID: 2800000, guid: a4dac7ca8203f1b4aa52e42930e64fca, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Flippers___sea_green_mosaic_Normal
+    second: {fileID: 2800000, guid: 479cb662932714c4c8e5aee02be8a804, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hippocampus___keeled_trunk_and_prehensile_coil_Seahorse___b
+    second: {fileID: 2800000, guid: 6f5e603882a96a8439dab9d13872ca3b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hippocampus___keeled_trunk_and_prehensile_coil_Seahorse___butte
+    second: {fileID: 2800000, guid: 0c4bba05e9a06d94a8103fd545b6fd37, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Lagoon___iridescent_skin_Base_Color
+    second: {fileID: 2800000, guid: a40a27f88b355ee42853a49d21008a80, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Lagoon___iridescent_skin_Normal
+    second: {fileID: 2800000, guid: dd9293b16f98d264b9833041591b0030, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Mandarin___fine_enamel_scales_Base_Color
+    second: {fileID: 2800000, guid: 04b05391f2f035c4aa6f2cc0efb7fc22, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Mandarin___fine_enamel_scales_Normal
+    second: {fileID: 2800000, guid: ff402e2bd449d4e40a76231fc51a0ff8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Midnight_indigo_piping_Base_Color
+    second: {fileID: 2800000, guid: 5c5a06e38afa2174d8e6f44411366cc6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Midnight_indigo_piping_Normal
+    second: {fileID: 2800000, guid: f521be3d71123f44c9abd0ebf268baff, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Mouth___warm_shadow_basecolor
+    second: {fileID: 2800000, guid: a10e1570d61793c4db80bb584cd36dd7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Olive_orbital_ridge_basecolor
+    second: {fileID: 2800000, guid: dd78f14ca0943474fb6e45b3bbd552af, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Orchid_lips_basecolor
+    second: {fileID: 2800000, guid: daea7d8bf8a09ff439c0657050f46b76, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Persimmon_lips_basecolor
+    second: {fileID: 2800000, guid: 378dfa9ad9cdd7442bc91421912f5707, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Plastron___warm_ivory_Base_Color
+    second: {fileID: 2800000, guid: 84fe8665a7231494aa8a0d244d5274c7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Plastron___warm_ivory_Normal
+    second: {fileID: 2800000, guid: 38f7b67fe2f5071498fe84a6bafbf9a9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Saffron_ray_basecolor
+    second: {fileID: 2800000, guid: 3b0c93dea114b9b43a563d29f7d3d235, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Seahorse___amber_stipple_Base_Color
+    second: {fileID: 2800000, guid: f60288dd30f755448889bd3a06538a20, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Seahorse___amber_stipple_Normal
+    second: {fileID: 2800000, guid: 6878e74048c244a439d72eb762645ba3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Seahorse___fire_opal_back_Base_Color
+    second: {fileID: 2800000, guid: 73c90c98049b25046af07721759e0489, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Seahorse___fire_opal_back_Normal
+    second: {fileID: 2800000, guid: ab50b4911144fde45a524af09beeddd6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Seahorse___honey_ridge_basecolor
+    second: {fileID: 2800000, guid: c213c35de721e2d44bee1f1371ce84b0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Seahorse___translucent_gold_basecolor
+    second: {fileID: 2800000, guid: 7f3ac2712ef717645b882d1708f8cc20, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Slate_blue_rim_rays_basecolor
+    second: {fileID: 2800000, guid: ef6a30772100f014a9ba454e2c456b7d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Turtle___beak_line_basecolor
+    second: {fileID: 2800000, guid: 7fa2839a31537c14e98774b582b51407, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Turtle___reticulated_olive_jade_Base_Color
+    second: {fileID: 2800000, guid: b4ea1a62e07417e42aa7e63d9719a00b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Turtle___reticulated_olive_jade_Normal
+    second: {fileID: 2800000, guid: f7ef1dec9acfa7d47b8e8629840a953d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Turtle___soft_neck_folds_Base_Color
+    second: {fileID: 2800000, guid: bc4034870e6f73b468361360bd4d9d41, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Turtle___soft_neck_folds_Normal
+    second: {fileID: 2800000, guid: d986d05ea63471142bd34901e26cb4ea, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Vermilion_fin_silk_basecolor
+    second: {fileID: 2800000, guid: 5941e27c70508c3479b70fe5de27c604, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,651 @@
+fileFormatVersion: 2
+guid: e4407006b87b8e349b112fdf976e755d
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Air pearls
+    second: {fileID: 2100000, guid: ed43b1a69a7b7f645810f2033f8c57c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Aqua glints
+    second: {fileID: 2100000, guid: dcd3469a56c4216468a18306740a951f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blue black slate
+    second: {fileID: 2100000, guid: e31d7dd32e58ae340955918421ae75b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blue molded livewell
+    second: {fileID: 2100000, guid: 1cdffa9cabc969b49b722c221135704c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bright blue rim
+    second: {fileID: 2100000, guid: 6b615333227d7cd4793f9593c39e4f42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bronze hardware
+    second: {fileID: 2100000, guid: 7fe085b0fb2d1074ea2400070d2351c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Brushed aluminum
+    second: {fileID: 2100000, guid: a2a6fc1b641b2e24d8bc2f34f7409949, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cast graphite
+    second: {fileID: 2100000, guid: 81c6d026874e85f4d8d978325b0612cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chalk white
+    second: {fileID: 2100000, guid: ddfded4c9eac3fd459abfd1f8e56cecf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Clear aquarium water
+    second: {fileID: 2100000, guid: 846db2b4a205f9249ae73376d2c22493, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Clear fish bag film
+    second: {fileID: 2100000, guid: 86751266db865ed45bc3c035aa94fa1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Clear float glass
+    second: {fileID: 2100000, guid: 1557418457bedec49afc9e2c84b05697, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cobalt binding
+    second: {fileID: 2100000, guid: 9973877bd36acbe45a1f0aa87419bf1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cream stoneware
+    second: {fileID: 2100000, guid: f9256d094d8eb2745a7349c2e49087cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Deep marine enamel
+    second: {fileID: 2100000, guid: 951054beface59e4bb524589dee1d900, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Deep turquoise water
+    second: {fileID: 2100000, guid: 2f044a3bca84e474fa09a01bda6804aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Dove grey plumbing
+    second: {fileID: 2100000, guid: 598585de52142864eb61cc653c0a950b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fin blue
+    second: {fileID: 2100000, guid: 01f48eb13b709144b86bc4eda4a241a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fresh soil
+    second: {fileID: 2100000, guid: cc6b1087b5b932e4baaf6f05ad4c6442, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Frosted warm tube
+    second: {fileID: 2100000, guid: 631e7d3a7dfb7e949a97e371fcb52709, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Golden sign pine
+    second: {fileID: 2100000, guid: 79f6ffda6065ee34d80a82131acfd85f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Granulated feed
+    second: {fileID: 2100000, guid: 32313a8fd036e2643a5542ed95bcc991, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf green 0
+    second: {fileID: 2100000, guid: 63541b939d73bdf49b88c29b009965f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf green 1
+    second: {fileID: 2100000, guid: e6f32813707fd324980eca3a44a412f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf green 2
+    second: {fileID: 2100000, guid: 1d2a585b6c21c1343a56a1f80a5aea33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Natural flax
+    second: {fileID: 2100000, guid: 7e36b783317bee44595b7a87df523275, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ochre scales
+    second: {fileID: 2100000, guid: 8663ab23de4ff6549804058d7e6f62ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 x grain 1"
+    second: {fileID: 2100000, guid: 30492a883d3ae5f42b846d6880ce99d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 x grain 2"
+    second: {fileID: 2100000, guid: 048e38c4287dd5b4b9dcadb656efc66d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 x grain 3"
+    second: {fileID: 2100000, guid: a41ffa1ad4731da4d9c007eab40d2a6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 y grain 1"
+    second: {fileID: 2100000, guid: be0cdd48dc4251945b743f5a5c324a1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 y grain 2"
+    second: {fileID: 2100000, guid: 3806ad627661edd4db4596829e4d6e44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 y grain 3"
+    second: {fileID: 2100000, guid: f4c695af2682642429f21926c640cba9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 z grain 1"
+    second: {fileID: 2100000, guid: 76e4a066063b08f4b984f2159502b7b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 z grain 2"
+    second: {fileID: 2100000, guid: a9cb9f4083a8fcd4fa49d31cb87015d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Oiled cedar \u2022 z grain 3"
+    second: {fileID: 2100000, guid: fed7db0ece56e9f4b9c2bc72bba2b8a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Orange fins
+    second: {fileID: 2100000, guid: 2670794fa171ba342bcc0cf962420087, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Prussian blue ink
+    second: {fileID: 2100000, guid: d7e38d8045f3314468495927069ab7c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quartz gravel 0
+    second: {fileID: 2100000, guid: de420795f8a550e46a09b0d2b7cd9c7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quartz gravel 1
+    second: {fileID: 2100000, guid: d42a6e1c0b8110940b7cb0c5d6e37950, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quartz gravel 2
+    second: {fileID: 2100000, guid: a10772a9f7a074d4397d70b48fda9522, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Quartz gravel 3
+    second: {fileID: 2100000, guid: 0cd83d1a64986354398ed61240717b3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red butterfly valves
+    second: {fileID: 2100000, guid: de2ee3cbccb6b904e9467f951097f9d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sea green scales
+    second: {fileID: 2100000, guid: 854006372d90fae45ae8248b0257068f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Silver blue fish
+    second: {fileID: 2100000, guid: 7eb5e0191f9c6c04fabe8dc9742163a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Silver olive scales
+    second: {fileID: 2100000, guid: 46dfaf52fc5ddc444888f9e789e37c76, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Woven ultramarine canopy
+    second: {fileID: 2100000, guid: 511b4627c3d25a94ea97f91b1776a589, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Air_pearls_basecolor
+    second: {fileID: 2800000, guid: bf080bff8fa470143a25ebc8f06d8b1d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Aqua_glints_basecolor
+    second: {fileID: 2800000, guid: 89669c5b15bde7048919cad9cab2385b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Blue_black_slate_basecolor
+    second: {fileID: 2800000, guid: 249a66ade1fb7b64d9740ddbb8f1778b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Blue_molded_livewell_Base_Color
+    second: {fileID: 2800000, guid: ffc1404f579a2cc44bbbbca554451506, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Blue_molded_livewell_Normal
+    second: {fileID: 2800000, guid: 08f63581af88316408a3054d83ac5576, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Bright_blue_rim_basecolor
+    second: {fileID: 2800000, guid: ab8e1459b9d39c54ebe750b0ced2f926, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Bronze_hardware_basecolor
+    second: {fileID: 2800000, guid: f949df99d89d4444eaea478a197bb07c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Brushed_aluminum_basecolor
+    second: {fileID: 2800000, guid: 1907d7c89b655964a9fbc688c9daa6bd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cast_graphite_basecolor
+    second: {fileID: 2800000, guid: ed2922d75d9a92f4e8b975deed9aa86a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chalk_white_basecolor
+    second: {fileID: 2800000, guid: 921b45379820377409f56d78c4375104, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Clear_aquarium_water_basecolor
+    second: {fileID: 2800000, guid: 9c7f4a81ccbd16145ab92d694a08b488, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Clear_fish_bag_film_basecolor
+    second: {fileID: 2800000, guid: 1cad3c255d537eb448d139ff746aa694, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Clear_float_glass_basecolor
+    second: {fileID: 2800000, guid: 6f92651cc1418064b8a3b1c8a689bbbc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cobalt_binding_basecolor
+    second: {fileID: 2800000, guid: 54fa80d6000031b46a229f969b1ac890, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cream_stoneware_basecolor
+    second: {fileID: 2800000, guid: 4aa50dd3648fdd341814fba320eb252f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Deep_marine_enamel_basecolor
+    second: {fileID: 2800000, guid: 340d94a09e755bc47ae1367b92d3d7a8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Deep_turquoise_water_Base_Color
+    second: {fileID: 2800000, guid: d376b197f30195b4caadb546ed176c76, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Deep_turquoise_water_Normal
+    second: {fileID: 2800000, guid: 64fcd1b187c071b478e6420c016d9b24, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Dove_grey_plumbing_basecolor
+    second: {fileID: 2800000, guid: d992e6c9d0cff3742b293835d91aa85d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fin_blue_basecolor
+    second: {fileID: 2800000, guid: 5d7ba572b2447fe40a2ca9674dc6c3e5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Fresh_soil_basecolor
+    second: {fileID: 2800000, guid: ee897029b3c324a4893f6b818eac91d8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Frosted_warm_tube_basecolor
+    second: {fileID: 2800000, guid: 561f5592b321db04b999f382c16b1ecc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Golden_sign_pine_Base_Color
+    second: {fileID: 2800000, guid: 65a0eda048327544c884041e5e33e609, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Golden_sign_pine_Normal
+    second: {fileID: 2800000, guid: 2051cd5e6804e654382770b519dd4441, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Leaf_green_0_basecolor
+    second: {fileID: 2800000, guid: 0b63f7ee406a00e4a97607b0f65b41c4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Leaf_green_1_basecolor
+    second: {fileID: 2800000, guid: a5e9c56c0d288e147bd68e10fce4af58, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Leaf_green_2_basecolor
+    second: {fileID: 2800000, guid: 5bab39fe454b9484fbbb83c0297a1549, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Natural_flax_basecolor
+    second: {fileID: 2800000, guid: 0ce4ae9c4ba3f90468c8254bc3bcdb58, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Ochre_fish_feed_Granulated_feed_Base_Color
+    second: {fileID: 2800000, guid: c3bee6da8b20e5b489a6e7fd252ff04d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Ochre_fish_feed_Granulated_feed_Normal
+    second: {fileID: 2800000, guid: c2b398ff5455fca48a73c0bf3a4183ac, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Ochre_scales_basecolor
+    second: {fileID: 2800000, guid: 9c204c90a10fc69429914d9d9902743a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___x_grain_1_Base_Color
+    second: {fileID: 2800000, guid: c6a278fd57e5e4242b3018454f7edfee, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___x_grain_1_Normal
+    second: {fileID: 2800000, guid: 7c2a99bbabcc25d4abbf71168a93d16a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___x_grain_2_Base_Color
+    second: {fileID: 2800000, guid: 49bc04d678379ac4cac9f78db2e8ecef, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___x_grain_2_Normal
+    second: {fileID: 2800000, guid: a8995d8d0d265324d97c681bf11a1afa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___x_grain_3_Base_Color
+    second: {fileID: 2800000, guid: 7fc04daeff860c04ab1ff6511fa3de83, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___x_grain_3_Normal
+    second: {fileID: 2800000, guid: 421c116c0cc16b8499a9bb4b5b473fe3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___y_grain_1_Base_Color
+    second: {fileID: 2800000, guid: db66160bb96127446a01425e658698eb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___y_grain_1_Normal
+    second: {fileID: 2800000, guid: 49ab6e9cc18793c4bac2994dd33ce4e2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___y_grain_2_Base_Color
+    second: {fileID: 2800000, guid: 28442d485a0802c4db47b9f814020870, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___y_grain_2_Normal
+    second: {fileID: 2800000, guid: 647dc507fdfb17b43a46c354921c3575, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___y_grain_3_Base_Color
+    second: {fileID: 2800000, guid: 3c5489873df35854bbd02e2279e21dfd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___y_grain_3_Normal
+    second: {fileID: 2800000, guid: ab87ad5a2c056774a8b8c5c636da9c61, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___z_grain_1_Base_Color
+    second: {fileID: 2800000, guid: 1e4ca3efe89a03346acd460b530bc8bd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___z_grain_1_Normal
+    second: {fileID: 2800000, guid: 9fa070fd81f97404ab532486db67d2ae, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___z_grain_2_Base_Color
+    second: {fileID: 2800000, guid: e234abfda86a67846a625e911bb1938e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___z_grain_2_Normal
+    second: {fileID: 2800000, guid: fa0badea29ee7e840a9763e61c2a1019, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___z_grain_3_Base_Color
+    second: {fileID: 2800000, guid: d35b3902d41009244a0951b5fc660e3a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Oiled_cedar___z_grain_3_Normal
+    second: {fileID: 2800000, guid: 0ec2dc4ed4021414db70778ee1f35da1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Orange_fins_basecolor
+    second: {fileID: 2800000, guid: 3032713da420eb545b9ed19f2760468a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Prussian_blue_ink_basecolor
+    second: {fileID: 2800000, guid: 60591b158bd97984ab5d647afb65d011, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Quartz_gravel_0_basecolor
+    second: {fileID: 2800000, guid: 6d500c2e00a77a2428b68c8f5d4dea33, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Quartz_gravel_1_basecolor
+    second: {fileID: 2800000, guid: e443667cefa02d24393d940142bd77d3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Quartz_gravel_2_basecolor
+    second: {fileID: 2800000, guid: d4c2360c517e4344d8bb6e43ebc8e60c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Quartz_gravel_3_basecolor
+    second: {fileID: 2800000, guid: e20d9c9dd1b895f438d393c38b33e041, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Red_butterfly_valves_basecolor
+    second: {fileID: 2800000, guid: 6e34a4901fc53f44682594109391fa36, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Sea_green_scales_basecolor
+    second: {fileID: 2800000, guid: a1f2e3baf96a0f9419dc2323c16b7268, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Silver_blue_fish_basecolor
+    second: {fileID: 2800000, guid: d7e966b392a7afa44b9a4be8497d22a4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Silver_olive_scales_basecolor
+    second: {fileID: 2800000, guid: bf7055f294bd0dc4a8af53e1fc5dede2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Woven_ultramarine_canopy_Base_Color
+    second: {fileID: 2800000, guid: 815ee063e27698943b77102faacab323, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Woven_ultramarine_canopy_Normal
+    second: {fileID: 2800000, guid: 7edab4fb3b751c141a2174c876f4431f, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

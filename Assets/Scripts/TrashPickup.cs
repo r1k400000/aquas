@@ -20,6 +20,7 @@ public class TrashPickup : MonoBehaviour
 
     TrashItem currentTrash;//simpan sampah terdekat
     TrashBank currentBank;//simpan bank sampah terdekat
+    FishShop currentShop;//simpan toko ikan terdekat (BARU)
     string message = "";//simpan teks sementara 
     float messageTimer;//htng mundur pesan smntr akn hlng
 
@@ -30,24 +31,33 @@ public class TrashPickup : MonoBehaviour
 
     void Update()
     {
-        FindNearest();//cr smph or bank smph plng dkt
+        //BARU: kl panel toko lg kebuka, semua interaksi dihentikan dan teks petunjuk dikosongkan
+        if (FishShop.IsAnyOpen)
+        {
+            if (promptText != null) promptText.text = "";
+            return;
+        }
+
+        FindNearest();//cr smph, bank smph, or toko ikan plng dkt
         //kl ada psn smntr  dikurangi wktny pln2
         if (messageTimer > 0f) messageTimer -= Time.deltaTime;
         UpdatePrompt();//pembaruan petunjuk
         //cek apkh keyboard kedetek and apkh tombol e ditekan
         if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
-            if (currentBank != null) Sell();//kl lg dkt bank smph mk jual semua
+            if (currentShop != null) currentShop.Open();//BARU: kl lg dkt toko ikan mk buka panel toko
+            else if (currentBank != null) Sell();//kl lg dkt bank smph mk jual semua
             else if (currentTrash != null) TryPickup(currentTrash);//kl lg dkt sampah mk ambil
         }
     }
 
-    //cari sampah atau bank yang paling dekat
+    //cari sampah, bank, atau toko yang paling dekat
     void FindNearest()
     {
         //reset target sblmnya
         currentTrash = null;
         currentBank = null;
+        currentShop = null;//BARU
 
         Vector3 center = transform.position + centerOffset;//menentukan titik tengah bola radar
         Collider[] hits = Physics.OverlapSphere(center, pickupRadius, Physics.AllLayers, QueryTriggerInteraction.Collide);//daftar benda sekitar player
@@ -59,6 +69,17 @@ public class TrashPickup : MonoBehaviour
             float d = (hit.bounds.ClosestPoint(center) - center).sqrMagnitude;
             if (d >= best) continue;//kl bnda lebih jauh dr jrk terdekat smntara mk dilewati
 
+            //BARU: cek apkh benda punya script fishshop (toko ikan)
+            FishShop shop = hit.GetComponentInParent<FishShop>();
+            if (shop != null)
+            {
+                best = d;//smpn sbg rekor jrk terdekat baru
+                currentShop = shop;//target skrng toko ikan
+                currentBank = null;//kosongkan target bank
+                currentTrash = null;//kosongkan target sampah
+                continue;
+            }
+
             //cek apkh benda punya script trashbank
             TrashBank bank = hit.GetComponentInParent<TrashBank>();
             if (bank != null)
@@ -66,6 +87,7 @@ public class TrashPickup : MonoBehaviour
                 best = d;//smpn sbg rekor jrk terdekat baru
                 currentBank = bank;//target skrng bank sampah
                 currentTrash = null;//kosongkan target sampah
+                currentShop = null;//kosongkan target toko
                 continue;
             }
 
@@ -76,6 +98,7 @@ public class TrashPickup : MonoBehaviour
                 best = d;//smpn sbg rekor jrk terdekat baru
                 currentTrash = t;//target skrng sampah ini
                 currentBank = null;//ksngkn target bank
+                currentShop = null;//kosongkan target toko
             }
         }
     }
@@ -91,8 +114,13 @@ public class TrashPickup : MonoBehaviour
             return;
         }
 
+        //BARU: kl lg dkt toko ikan
+        if (currentShop != null)
+        {
+            promptText.text = "Tekan E untuk buka " + currentShop.shopName;
+        }
         //kl lg dkt bank sampah
-        if (currentBank != null)
+        else if (currentBank != null)
         {
             if (inventory.items.Count == 0)//kl gk ada sampah
                 promptText.text = currentBank.bankName + ": belum ada sampah untuk dijual";
