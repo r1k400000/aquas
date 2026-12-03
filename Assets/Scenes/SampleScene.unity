@@ -28061,13 +28061,13 @@ MonoBehaviour:
   levels:
   - pointsToNext: 5
     bagSlots: 5
-    oxygenSeconds: 30
+    oxygenSeconds: 180
   - pointsToNext: 10
     bagSlots: 7
-    oxygenSeconds: 40
+    oxygenSeconds: 240
   - pointsToNext: 15
     bagSlots: 9
-    oxygenSeconds: 50
+    oxygenSeconds: 360
   saveProgress: 1
   level: 1
   points: 0
