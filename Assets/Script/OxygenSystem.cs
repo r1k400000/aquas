@@ -15,6 +15,20 @@ public class OxygenSystem : MonoBehaviour
     public Transform waterSurface;
     public float headOffset = 1.5f;
 
+    [Header("Nyawa (Hati)")]
+    [Tooltip("Jumlah nyawa di awal")]
+    public int maxLives = 3;
+    [Tooltip("Nyawa saat ini (bisa dilihat berkurang di Inspector saat Play)")]
+    public int currentLives;
+    [Tooltip("Seret gambar hati dari HeartsPanel, urut dari kiri ke kanan (Heart1, Heart2, Heart3)")]
+    public Image[] heartImages;
+    [Tooltip("Warna hati yang sudah hilang")]
+    public Color lostHeartColor = new Color(1f, 1f, 1f, 0.2f);
+    [Tooltip("Opsional: gambar hati kosong. Kalau diisi, hati yang hilang berganti gambar ini")]
+    public Sprite emptyHeartSprite;
+    [Tooltip("Opsional: suara saat nyawa berkurang")]
+    public AudioSource loseLifeSound;
+
     [Header("Respawn")]
     public Transform respawnPoint;   // kosongkan untuk pakai posisi awal Player
 
@@ -40,6 +54,7 @@ public class OxygenSystem : MonoBehaviour
     CharacterController cc;
     Vector3 startPosition;
     Quaternion startRotation;
+    Sprite[] fullHeartSprites;       // simpan gambar hati penuh bawaan
 
     void Start()
     {
@@ -47,6 +62,13 @@ public class OxygenSystem : MonoBehaviour
         cc = GetComponent<CharacterController>();
         startPosition = transform.position;
         startRotation = transform.rotation;
+
+        // nyawa mulai penuh
+        currentLives = maxLives;
+        fullHeartSprites = new Sprite[heartImages.Length];
+        for (int i = 0; i < heartImages.Length; i++)
+            if (heartImages[i] != null) fullHeartSprites[i] = heartImages[i].sprite;
+        UpdateHearts();
 
         if (oxygenSlider != null)
         {
@@ -111,7 +133,54 @@ public class OxygenSystem : MonoBehaviour
             else if (!isLow && warningSound.isPlaying) warningSound.Stop();
         }
 
-        if (currentOxygen <= 0f) Respawn();
+        // BARU: napas habis -> nyawa berkurang (bukan langsung respawn)
+        if (currentOxygen <= 0f) LoseLife();
+    }
+
+    // BARU: kurangi 1 nyawa. Kalau masih ada nyawa, napas diisi penuh lagi. Kalau habis, baru respawn.
+    void LoseLife()
+    {
+        currentLives--;
+        UpdateHearts();
+
+        if (loseLifeSound != null) loseLifeSound.Play();
+
+        // layar merah sekilas sebagai tanda kena
+        if (redFlash != null)
+        {
+            Color c = redFlash.color;
+            c.a = 0.6f;
+            redFlash.color = c;
+        }
+
+        if (currentLives <= 0)
+        {
+            Respawn(); // semua nyawa habis
+        }
+        else
+        {
+            currentOxygen = maxOxygen; // masih punya nyawa: napas diisi penuh, lanjut di tempat
+            if (warningSound != null) warningSound.Stop();
+        }
+    }
+
+    // BARU: perbarui tampilan hati sesuai jumlah nyawa
+    void UpdateHearts()
+    {
+        for (int i = 0; i < heartImages.Length; i++)
+        {
+            Image img = heartImages[i];
+            if (img == null) continue;
+
+            // hati di luar jumlah maxLives disembunyikan
+            img.gameObject.SetActive(i < maxLives);
+
+            bool alive = i < currentLives;
+            img.color = alive ? Color.white : lostHeartColor;
+
+            if (emptyHeartSprite != null)
+                img.sprite = alive ? fullHeartSprites[i] : emptyHeartSprite;
+        }
     }
 
     // Mengubah lama napas (dipakai saat ekosistem naik level)
@@ -132,6 +201,10 @@ public class OxygenSystem : MonoBehaviour
         if (cc != null) cc.enabled = true;
 
         currentOxygen = maxOxygen;
+
+        // BARU: nyawa dikembalikan penuh setelah respawn
+        currentLives = maxLives;
+        UpdateHearts();
 
         if (redFlash != null) redFlash.color = new Color(1f, 0f, 0f, 0f);
         if (warningText != null) warningText.gameObject.SetActive(false);
